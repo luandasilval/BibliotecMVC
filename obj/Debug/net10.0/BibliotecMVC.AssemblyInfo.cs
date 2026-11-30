@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BibliotecMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bd67bd93ef15529054d9da9eca5ce91af1d3e19")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56d96159ecdf887a05bf8dcbdc92e78e218a2839")]
 [assembly: System.Reflection.AssemblyProductAttribute("BibliotecMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BibliotecMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

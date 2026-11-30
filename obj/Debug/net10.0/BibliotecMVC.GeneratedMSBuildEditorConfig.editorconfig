@@ -35,8 +35,8 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/56597427858/Desktop/BibliotecMVC/Views/Livro/ListagemAdmistrador.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGl2cm9cTGlzdGFnZW1BZG1pc3RyYWRvci5jc2h0bWw=
+[C:/Users/56597427858/Desktop/BibliotecMVC/Views/Livro/ListagemAdministrador.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTGl2cm9cTGlzdGFnZW1BZG1pbmlzdHJhZG9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/56597427858/Desktop/BibliotecMVC/Views/Login/AcessoNegado.cshtml]
@@ -57,6 +57,10 @@ build_metadata.AdditionalFiles.CssScope =
 
 [C:/Users/56597427858/Desktop/BibliotecMVC/Views/Shared/_MenuLateral.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9NZW51TGF0ZXJhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/56597427858/Desktop/BibliotecMVC/Views/Usuario/Cadastrar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDYWRhc3RyYXIuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [C:/Users/56597427858/Desktop/BibliotecMVC/Views/_ViewImports.cshtml]
