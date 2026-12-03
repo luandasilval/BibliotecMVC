@@ -243,3 +243,5 @@ C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\8wzncd73j
 C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\h9gvab2hcb-{0}-xsujtiosw1-xsujtiosw1.gz
 C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\51bx70229g-{0}-j7hahvgyzd-j7hahvgyzd.gz
 C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\2h0h2r17c1-{0}-9p1l5ok7ze-9p1l5ok7ze.gz
+C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\6uvc103zf8-{0}-59qmy2arsj-59qmy2arsj.gz
+C:\Users\56597427858\Desktop\BibliotecMVC\obj\Debug\net10.0\compressed\fcavk9ljz4-{0}-jksgdeheqa-jksgdeheqa.gz
